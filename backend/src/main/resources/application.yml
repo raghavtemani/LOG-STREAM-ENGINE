@@ -1,0 +1,33 @@
+server:
+  port: 8080
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/logstream}
+    username: ${DB_USER:logstream}
+    password: ${DB_PASSWORD:logstream_dev}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  elasticsearch:
+    uris: ${ES_URI:http://localhost:9200}
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: 6379
+  jackson:
+    default-property-inclusion: non_null
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics
+logstream:
+  jwt-secret: ${JWT_SECRET:CHANGE_THIS_DEVELOPMENT_SECRET_TO_A_LONG_RANDOM_32_BYTE_VALUE}
+  cors-origin: ${CORS_ORIGIN:http://localhost:5173}
+  processing:
+    core-pool-size: 4
+    max-pool-size: 8
+    queue-capacity: 1000
+  sampling:
+    default-percent: 100
