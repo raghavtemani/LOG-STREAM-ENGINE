@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LogStream Engine — PROD-184
 
 A full-stack log aggregation and observability prototype built to the supplied PRD.
@@ -87,3 +88,7 @@ cd backend && mvn spring-boot:run
 cd frontend && npm install && npm run dev
 ```
 Set the environment variables documented in `docker-compose.yml`.
+=======
+# LOG-STREAM-ENGINE
+Log Stream Engine is a real-time log processing and monitoring system designed to collect, process, analyze, and stream application logs efficiently. It helps developers monitor system activities, identify errors, detect anomalies, and gain actionable insights through structured log data.
+>>>>>>> fcb3c2f34e6898844f0e67871af2e9bbcf0a1669
